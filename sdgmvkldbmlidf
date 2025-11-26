@@ -1,0 +1,14 @@
+import pandas as pd
+series=pd.DataFrame({'series_A':[10,20,30,40,50],
+                    'series_B':[40,50,60,70,80,]})
+print(series.head())
+sum_series=series.sum()
+print("sum of series:",sum_series)
+mean_b=series['series_B'].mean()
+print("\nmean of series B:",mean_b)
+smallest_A=series['series_A'].min()
+print("\nsmallest element of series A:",smallest_A)
+common_items=set(series['series_A']).intersection(series['series_B'])
+print("\ncommon to both:",common_items)
+mode_b=series['series_B'].mode()
+print("\n mode of series_B",mode_b)
